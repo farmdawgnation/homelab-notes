@@ -29,6 +29,7 @@ In order to support this the following process is followed:
   * `sudo mkdir -p tmp/builtin/optional`
 * download tcz extensions to the `tmp/builtin/optional` folder
 * create `tmp/builtin/onboot.lst` and list extensions to load on boot
+* edit `/etc/shadow` to set a password for `tc` or add authorized keys to the tc user
 * Repack the rootfs
   * `sudo find | sudo cpio -o -H newc | gzip -2 > ../rootfs.gz`
 * Upload the new rootfs to the netboot server
